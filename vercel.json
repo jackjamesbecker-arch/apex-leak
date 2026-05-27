@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/paste", "destination": "/paste.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
